@@ -60,7 +60,26 @@ Acceptane testing
 * Includes both functional and non-functional testing. 
 * Carried out by any organization or end users.
 
-### * Test scope
+### * Test scope - Kert
+In Scope
+* User authentication
+* POS station management
+* Inventory management
+* Dynamic pricing logic for products
+* Client-side functionality
+* Order-related data processing and updates
+* Performance testing
+* Load testing
+* Reliability testing
+* Usability evaluation
+* Compatibility testing
+
+Out of scope
+* Third-party services
+* Hardware or network infrastructure testing
+* Deep security testing
+* Performance testing under extreme load
+
 ### * Test approach
 ### * Test environment
 ### * Entry and exit criteria
