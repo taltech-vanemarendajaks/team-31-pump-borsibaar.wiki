@@ -29,6 +29,37 @@ Non-Functional Testing Objectives
 * Compatibility - Application should work on major browsers and support mobile view.
 
 ### * Testing levels (e.g. unit, integration, system) - Kert
+
+Unit testing - focus on testing individual components or modules like price calculations.
+For backend use JUnit and for frontend use Jest or React Testing library.
+
+Frontend:
+* Verifying correct rendering of user interface components.
+* Testing form validation logic
+* Testing price calculation and dynamic pricing logic
+* Testing user interactions
+
+Backend:
+* Testing business logic - dynamic pricing, inventory updates, calculation rules
+* Verifying input validation
+* Testing service layer logic
+* Verifying correct exception handling for invalid scenarios
+
+System intergration testing:
+* Test integration between backend and database
+* Test integration between frontend and backend
+* Test integration with Google login
+
+System testing
+* Test end-to-end user flows
+* Admin operations
+* Non-functional testing (performance, load)
+
+Acceptane testing
+* Performed from the client’s and end user’s perspective to evaluate whether the system meets business needs and defined objectives. 
+* Includes both functional and non-functional testing. 
+* Carried out by any organization or end users.
+
 ### * Test scope
 ### * Test approach
 ### * Test environment
