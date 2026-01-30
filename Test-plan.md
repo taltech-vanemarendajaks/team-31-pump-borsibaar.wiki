@@ -28,7 +28,7 @@ Non-Functional Testing Objectives
 * Usability - Application should be easy to navigate
 * Compatibility - Application should work on major browsers and support mobile view.
 
-### * Testing levels (e.g. unit, integration, system)
+### * Testing levels (e.g. unit, integration, system) - Kert
 ### * Test scope
 ### * Test approach
 ### * Test environment
