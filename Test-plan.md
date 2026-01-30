@@ -1,13 +1,38 @@
-For the Borsibaar project, create a test plan. 
+## For the Borsibaar project, create a test plan. 
 
-The test plan should include:
+## The test plan should include:
 
-* Testing objectives - Kert
-* Testing levels (e.g. unit, integration, system)
-* Test scope
-* Test approach
-* Test environment
-* Entry and exit criteria
-* Roles and responsibilities
-* Risks and assumptions
-* Test deliverables
+### * Testing objectives - Kert
+
+The main objective of this test plan is to ensure that the Börsi baar web application functions according to business requirements, is stable under expected user load, and provides a reliable and secure experience for end users.
+
+The goal of functional testing is to verify that all application features work correctly according to requirements. Functional testing will be performed using both manual testing and automation tools. This phase ensures that the core functionality of the system operates as expected.
+
+Functional Testing Objectives
+
+* User login and logout
+* User onboarding
+* Organization settings, including dynamic price increase and decrease steps
+* POS station management: station CRUD operations and employee assignment
+* Inventory management: Category CRUD, Inventory CRUD, Adding and removing inventory, Inventory history tracking
+* Dynamic pricing for products
+* Client-side functionality: displaying products, correct prices, and price history
+
+The goal for non-functional testing is to check performance, reliability, scalability and other non-functional aspects of the software system. This is performed after functional testing. Testing should be performed mainly using tools and helps assess how well the system performs.
+
+Non-Functional Testing Objectives
+
+* Performance - Pages should load within 3 seconds
+* Load - System should support at least 25 concurrent users
+* Reliability - No system crashes during normal use
+* Usability - Application should be easy to navigate
+* Compatibility - Application should work on major browsers and support mobile view.
+
+### * Testing levels (e.g. unit, integration, system)
+### * Test scope
+### * Test approach
+### * Test environment
+### * Entry and exit criteria
+### * Roles and responsibilities
+### * Risks and assumptions
+### * Test deliverables
