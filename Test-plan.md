@@ -80,8 +80,31 @@ Out of scope
 * Deep security testing
 * Performance testing under extreme load
 
-### * Test approach
-### * Test environment
+### * Test approach - Karl
+The testing approach combines automated and manual methodologies to ensure comprehensive coverage.
+
+#### Automated Testing
+CI/CD Integration: Automated tests should run on every Pull Request to ensure no regressions are introduced.
+Backend: Focus on high-risk areas like dynamic pricing algorithms and inventory transactions.
+Frontend: Focus on critical UI components and form validation logic.
+#### Manual Testing
+Exploratory Testing: Conducted at the end of each sprint to find edge cases not covered by automated tests.
+UI/UX Verification: Manual verification of responsiveness and browser compatibility across Chrome, Firefox, and Safari.
+#### Tools
+Backend: JUnit 5, Mockito, AssertJ.
+Frontend: Jest, React Testing Library.
+Performance: Apache JMeter or k6 for load testing.
+Manual: Postman for API testing, Browser DevTools.
+### * Test environment - Karl
+#### Local Development Environment
+Developers run the full stack using Docker Compose.
+Local PostgreSQL instance for data persistence.
+Mocked OAuth2 responses where applicable or using a dedicated test Google Client ID.
+#### Staging / Test Environment
+A production-like environment hosted in a containerized environment.
+Used for System Integration Testing and Acceptance Testing.
+Populated with anonymized or synthetic data.
+
 ### * Entry and exit criteria
 ### * Roles and responsibilities
 ### * Risks and assumptions
