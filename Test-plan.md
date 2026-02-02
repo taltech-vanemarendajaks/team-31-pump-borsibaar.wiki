@@ -105,7 +105,24 @@ A production-like environment hosted in a containerized environment.
 Used for System Integration Testing and Acceptance Testing.
 Populated with anonymized or synthetic data.
 
-### * Entry and exit criteria
+### * Entry and exit criteria - Art
+#### Entry criteria
+- Code for the feature is finished and committed to a feature branch.
+- All code compiles successfully, both backend and frontend build without issues.
+- Docker environment is functional, `docker compose up` successfully starts PostgreSQL and backend.
+- Environment variables are configured correctly.
+- Developer has run the application locally and verified basic functionality works.
+- PR has been created with a clear description of changes made.
+#### Exit Criteria
+
+- All automated unit tests pass, backend tests and frontend tests if applicable.
+- Code has been reviewed and approved by at least two team members as per team policy.
+- No merge conflicts exist with master.
+- CI/CD pipeline passes successfully.
+- Manual smoke testing completed - developer has verified everything works locally as expected.
+- Code follows project patterns and best practices.
+- No critical bugs remain for the changed functionality.
+
 ### * Roles and responsibilities
 ### * Risks and assumptions
 ### * Test deliverables
