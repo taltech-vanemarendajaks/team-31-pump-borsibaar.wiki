@@ -123,7 +123,66 @@ Populated with anonymized or synthetic data.
 - Code follows project patterns and best practices.
 - No critical bugs remain for the changed functionality.
 
-### * Roles and responsibilities
+### * Roles and responsibilities - Karel
+### Roles
+- Team Lead (Andreas)
+- Full Stack developers (Everyone on team)
+- DevOps/CI/CD (Art, Karel)
+- Responsibilites for other roles will be fulfilled by either rotations or for whoever it makes the most sense to (worked on an task related to that, familiar with the problem, etc)
+
+### Responsibilities
+#### Full Stack developers
+#### Development and Unit testing
+- Write and maintain unit tests for all new code
+- Run tests locally before committing code
+- Fix identified bugs during any testing phase
+
+#### Code review
+- Review pull requests from other team members
+- Verify that automated tests are passing in the pipeline
+- Approve pull requests only when all exit criteria are met
+
+#### Manual testing
+- Conduct exploratory testing
+- Perform manual browser compatibility testing
+- Perform UI/UX and responsiveness testing across different resolutions
+- Test edge cases not covered by automated tests
+
+#### Documentation
+- Log bugs in GitHub issue tracker with clear descriptions
+
+#### DevOps/CI/CD
+#### Infrastructure
+- Set up and maintain Docker Compose environment for local development
+- Configure and maintain staging/test environment
+- Manage environment variables and configuration files
+
+#### CI/CD Pipeline
+- Configure GitHub actions to run automated tests on every PR to master branch
+- Monitor CI/CD pipeline execution and troubleshoot failures
+
+#### Test Data Management
+- Prepare and maintain anonymized/synthetic test data for staging environment
+- Set up test Google OAuth2 client ID for authentication testing
+
+#### Product Owner (Either team lead or developers in our case)
+#### Requirements & Acceptance
+- Define acceptance criteria for features
+- Participate in acceptance testing
+- Provide feedback on usability and business requirements
+- Give final approval for release based on test results
+
+#### Business Validation
+- Validate that implemented features meet business logic
+- Test system from end-user perspective during acceptance testing
+
+#### End Users (developers or possibly mentor in our case)
+#### User acceptance testing
+- Test the application from an end-user perspective
+- Verify that real scenarios work correctly
+- Provide feedback on usability and user experience
+- Report bugs and unexpected behavior
+
 ### * Risks and assumptions
 ### * Test deliverables - Art
 #### Unit tests
