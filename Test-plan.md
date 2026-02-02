@@ -124,7 +124,6 @@ Populated with anonymized or synthetic data.
 - No critical bugs remain for the changed functionality.
 
 ### * Roles and responsibilities
-#### Feature Developer
 ### * Risks and assumptions
 ### * Test deliverables - Art
 #### Unit tests
