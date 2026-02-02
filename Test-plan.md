@@ -183,7 +183,33 @@ Populated with anonymized or synthetic data.
 - Provide feedback on usability and user experience
 - Report bugs and unexpected behavior
 
-### * Risks and assumptions
+### * Risks and assumptions - Andreas
+#### Organizational Issues
+- Limited Time Allocation: As coursework the project competes with every team member's external obligations, with approximately 8 hours of actual hands-on work per week per team member allotted, it is nigh impossible to have the members be as dedicated and immersed with the project. Lack of investment undoubtedly leads to cut corners, unrefined implementations and compromises in functionality.
+Chance = 4 (Unavoidable), Impact = 2 (Medium), Risk Score = 8.
+
+#### People Issues
+- Limited Spring Boot Expertise: While all team members are capable full-stack developers, the team lacks deep specialization in Java and Spring Boot. Development occurs alongside learning, which may result in slower delivery and/or subpar code. 
+Chance = 2 (Medium), Impact = 1 (Low), Risk Score = 2.
+- Insufficient Unit Testing Experience: The team has limited practical experience writing comprehensive unit tests. Combined with time constraints, test coverage may remain below optimal levels, potentially allowing defects to reach later stages.
+Chance = 2 (Medium), Impact = 2 (Medium), Risk Score = 4.
+- Rotating Responsibilities: Without dedicated roles for all positions, context switching between development and testing roles may reduce efficiency and thoroughness.
+Chance = 3 (High), Impact = 1 (Low), Risk Score = 3.
+
+#### Technical Issues
+- Development environment inconsistencies: Due to the development team running non-standardized (not organization specified) environments for development, the risk for "works on my machine" increases and communication may be less than ideal. Mitigated by docker usage however issues still may arise
+Chance = 1 (Low), Impact = 1 (Low), Risk Score = 1.
+
+#### Supplier/Dependency Issues
+- CI/CD Reliability: Due to relying on Github for the project's CI/CD we are not in control of potential service outages. Whilst Github is a large corporation and can provide near 100% uptime, having an on-premises CI/CD orchestrator eliminates reliance on Github as a service provider and/or the internet. 
+Chance = 1 (Low), Impact = 1 (Low), Risk Score = 1.
+- Google OAuth2 Reliability: Authentication depends entirely on Google's OAuth2 service. Any outage or API changes would prevent users from logging in. Fallback method would mitigate total service outage.
+Chance = 1 (Low), Impact = 2 (Low), Risk Score = 2.
+- Docker Hub Rate Limits: Pulling images from Docker Hub may be throttled if the server runs under a shared load balancer/IP address unauthenticated. Without caching, docker hub authentication or private registry hosting; any and all image building is rendered impossible.
+Chance = 2 (Medium), Impact = 3 (High), Risk Score = 6.
+- Infrastructure dependency: Whilst the machine is quite powerful, the development team is unable to increase resource allocation on it which may under extreme load cause delay in service downtime resolution.
+Chance = 1 (Low), Impact = 3 (High), Risk Score = 3.
+
 ### * Test deliverables - Art
 #### Unit tests
 - JUnit tests for backend covering service layer and controller logic
